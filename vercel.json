@@ -1,4 +1,8 @@
 {
-  "framework": null,
-  "rewrites": [{ "source": "/(.*)", "destination": "/api" }]
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://lab-backend-retry.vercel.app/$1"
+    }
+  ]
 }
